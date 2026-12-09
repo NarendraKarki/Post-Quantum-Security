@@ -1,0 +1,4 @@
+target,port,protocol,asset_id,asset_class,label,business_function,location,owner,vendor,data_lifetime_years,internet_facing,vendor_controlled,notes
+cloudflare.com,443,tls,EX-001,Web API and mobile channels,Public website edge,Marketing site,Vendor CDN,Head of Digital,Cloudflare,1,yes,yes,example row
+www.google.com,443,tls,EX-002,Cloud and software-as-a-service,Search provider,Reference,Vendor cloud,IT,Google,1,yes,yes,example row
+github.com,22,ssh,EX-003,Interbank partner and third-party links,Code hosting over SSH,Software delivery,Vendor cloud,Head of Engineering,GitHub,5,yes,yes,example row

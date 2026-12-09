@@ -114,3 +114,7 @@ You are free to share and adapt this material for any purpose, including commerc
 *Narendra Karki - CISSP | CISM | CISA | CAISP | CMCPSE*
 *ORCID: 0009-0002-5757-8615*
 *Free and public - educational, not legal advice*
+
+## PQC Scanner
+
+`scanner/` holds the PQC Scanner (`pqc-scan`): a read-only, deterministic scanner for TLS and SSH endpoints. It reports key-exchange, certificate and host-key exposure against the NIST IR 8547 schedule, and writes an inventory CSV in the columns of `pqc-migration/INVENTORY_TEMPLATE.csv` plus a Word or PDF assessment report. See [scanner/README.md](scanner/README.md). Educational, not legal advice.
