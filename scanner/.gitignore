@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+*.json
+*.csv
+!examples/*.csv
+!data/*.csv
+scan-*.md
+.ruff_cache/
+lab_targets.csv

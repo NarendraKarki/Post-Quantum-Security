@@ -1,0 +1,5 @@
+# One target per line. host[:port], tls://host:port, ssh://host[:port], cert:/path/file.pem
+# Port 22 is treated as SSH, everything else as TLS.
+cloudflare.com
+www.google.com
+github.com:22

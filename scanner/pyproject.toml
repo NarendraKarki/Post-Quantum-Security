@@ -1,0 +1,28 @@
+[project]
+name = "pqc-scan"
+version = "0.1.0"
+description = "Read-only scanner: which cryptography an endpoint relies on, whether it is quantum-vulnerable, and the NIST IR 8547 schedule"
+authors = [{ name = "Narendra Karki" }]
+requires-python = ">=3.9"
+dependencies = ["cryptography>=41.0"]
+license = { text = "CC-BY-4.0" }
+
+[tool.ruff]
+target-version = "py39"
+line-length = 115
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "S"]
+ignore = [
+  "S101",  # asserts in tests
+  "S110",  # try/except/pass in the test server shutdown path
+  "E501",
+  "UP045", # Optional[...] kept for Python 3.9 readers
+  "UP007",
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S", "B", "E402"]
+
+[tool.bandit]
+exclude_dirs = ["tests"]
